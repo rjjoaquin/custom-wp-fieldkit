@@ -1,0 +1,44 @@
+.fieldkit-locations label,
+.fieldkit-value fieldset > label {
+	display: inline-block;
+	margin: 0.25rem 0.75rem 0.25rem 0;
+}
+
+.fieldkit-card {
+	border: 1px solid #c3c4c7;
+	margin: 0.75rem 0;
+	padding: 0.75rem;
+}
+
+.fieldkit-definition,
+.fieldkit-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.fieldkit-definition label,
+.fieldkit-control {
+	display: grid;
+	gap: 0.25rem;
+}
+
+.fieldkit-value,
+.fieldkit-subfields,
+.fieldkit-card > fieldset,
+.fieldkit-actions {
+	margin: 0.75rem 0;
+}
+
+.fieldkit-control {
+	max-width: 32rem;
+}
+
+.fieldkit-image {
+	display: block;
+	max-width: 100%;
+}
+
+.fieldkit-image[hidden] {
+	display: none;
+}
